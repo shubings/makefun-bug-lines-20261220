@@ -14,7 +14,7 @@ ENTRY = (
     "which I opened to look busy during the meeting"
 )
 
-LIMIT = 200
+LIMIT = 200  # gate limit for this contest; the line lands well under it
 
 
 def output_path() -> str:
